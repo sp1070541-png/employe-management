@@ -5,3 +5,5 @@ db = SQLAlchemy()
 
 
 # for demo pupose
+
+# employee management
